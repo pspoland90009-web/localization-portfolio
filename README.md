@@ -14,7 +14,7 @@ I specialize in adapting video games for Russian-speaking audiences, ensuring th
 ---
 
 ### 🛠️ Technical Stack & Formats
-* **Engines & Software:** Unity (Built-in Localization Package), Visual Studio, Git / GitHub / Excel
+* **Engines & Software:** Unity (Built-in Localization Package), Visual Studio, Git / GitHub, Google Sheets / Excel
 * **File Formats:** `.json`, `.csv`, `.po`
 
 ---
