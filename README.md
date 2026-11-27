@@ -23,7 +23,7 @@ I specialize in adapting video games for Russian-speaking audiences, ensuring th
 
 | Project | Genre | Role & Scope | Links |
 | :--- | :--- | :--- | :--- |
-| **Lost Liminal** | First-Person Indie Horror | Full Russian localization (in-game text, dialogues, UI) & Steam store page adaptation. | **Steam:** [https://steampowered.com](https://store.steampowered.com/app/3491960/_Lost_Liminal/) **Update Post:** [https://steampowered.com](https://store.steampowered.com/news/app/3491960/view/667256672057557924?l=russian) |
+| **Lost Liminal** | First-Person Indie Horror | Full Russian localization (in-game text, dialogues, UI) & Steam store page adaptation. | **Steam:** [https://steampowered.com](https://store.steampowered.com/app/3491960/_Lost_Liminal/) <br> **Update Post:** [https://steampowered.com](https://store.steampowered.com/news/app/3491960/view/667256672057557924?l=russian) |
 
 ---
 
